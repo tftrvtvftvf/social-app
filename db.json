@@ -1,0 +1,37 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "小明",
+      "content": "今天天气真好，适合出去玩！",
+      "likes": 5,
+      "liked": false,
+      "time": "10分钟前"
+    },
+    {
+      "id": "2",
+      "username": "小红",
+      "content": "刚刚学会了一道新菜，好开心",
+      "likes": 12,
+      "liked": true,
+      "time": "1小时前"
+    },
+    {
+      "id": "3",
+      "username": "小刚",
+      "content": "推荐一本好书：《三体》",
+      "likes": 28,
+      "liked": false,
+      "time": "2小时前"
+    },
+    {
+      "username": "我的名字",
+      "content": "11",
+      "likes": 0,
+      "liked": false,
+      "time": "刚刚",
+      "id": "wkznhdhH_fA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
